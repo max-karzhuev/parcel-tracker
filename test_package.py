@@ -300,8 +300,8 @@ def test_get_package_doesnt_mutate() -> None:
     letter2 = Letter(2007, 3, 3, "Berlin", "Germany", 2008, 6, 7, "Rio", "Brazil", "John", "Leslie", "TEST000004",
                             "FedEx", 260, 150, 3, 4) #Non-standard
 
-    assert lst.active_shipments == 4
-
+    assert lst.active_shipments == 0
+    #NEWCHANGE
     lst.enqueue(parcel1)
     lst.enqueue(parcel2)
     lst.enqueue(letter1)
